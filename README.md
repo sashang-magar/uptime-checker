@@ -10,3 +10,8 @@ and record the results.
 ## Current status
 
 Repository setup and Git practice.
+
+## Purpose
+
+The project will monitor website availability and help practise
+reliability, automation, and operational troubleshooting.
