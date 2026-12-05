@@ -1,3 +1,3 @@
 # Merge Conflict Practice
 
-The uptime-checker will check website availability every five minutes.
+The uptime-checker will monitor website availability every minute.
