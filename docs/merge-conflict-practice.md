@@ -1,3 +1,3 @@
 # Merge Conflict Practice
 
-The uptime-checker currently has a basic project structure.
+The uptime-checker will monitor website availability every minute.
