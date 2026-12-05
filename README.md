@@ -15,3 +15,9 @@ Repository setup and Git practice.
 
 The project will monitor website availability and help practise
 reliability, automation, and operational troubleshooting.
+
+## Development workflow
+
+Changes are developed on separate Git branches.
+Each change is committed and reviewed through a
+GitHub Pull Request before being merged into main.
